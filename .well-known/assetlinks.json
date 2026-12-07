@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.hotkas.glassoptimizer",
+      "sha256_cert_fingerprints": [
+        "AF:EE:4F:7E:EA:FE:F8:42:9F:E3:0A:D6:D6:79:3A:99:09:21:D7:0C:D2:E5:8C:B0:62:BC:DB:14:0F:21:53:14"
+      ]
+    }
+  }
+]
